@@ -132,6 +132,7 @@ td.slot { white-space: nowrap; color: var(--muted); font-size: 0.86rem; text-tra
 .set-row .slot { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 700; padding-top: 2px; }
 .set-row .name { font-weight: 700; margin-bottom: 4px; }
 @media (max-width: 560px) { .set-row { grid-template-columns: minmax(0, 1fr); } }
+#sets .set-row { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 8px 12px; } #sets .set-row .name { margin-bottom: 0; }
 .pill { display: inline-block; font-size: 0.76rem; font-weight: 700; padding: 1px 9px; border-radius: 999px; background: var(--sunk); color: var(--muted); white-space: nowrap; }
 .pill.good { background: var(--good-soft); color: var(--good); }
 .pill.warn { background: var(--warn-soft); color: var(--warn); }
@@ -434,9 +435,9 @@ table.crt td.neu { color: var(--muted); }
     <li data-tab="now"><a class="ch" href="#tab-now">Character</a>
       <ul class="sub"><li><a href="#top">Character sheet</a></li><li><a href="#screens">Screenshots I need</a></li><li><a href="#next">Do next</a></li><li><a href="#prehunt">Before a hunt</a></li></ul></li>
     <li data-tab="build"><a class="ch" href="#tab-build">Gear &amp; build</a>
-      <ul class="sub"><li><a href="#gear">Equipment</a></li><li><a href="#imbue">Imbuements</a></li><li><a href="#winter">Wheel (Winter Update)</a></li><li><a href="#gems">Gems</a></li><li><a href="#systems">Blessings &amp; charms</a></li><li><a href="#prof">Proficiency</a></li></ul></li>
+      <ul class="sub"><li><a href="#gear">Equipment</a></li><li><a href="#sets">Sets by element</a></li><li><a href="#imbue">Imbuements</a></li><li><a href="#winter">Wheel (Winter Update)</a></li><li><a href="#gems">Gems</a></li><li><a href="#systems">Blessings &amp; charms</a></li><li><a href="#prof">Proficiency</a></li></ul></li>
     <li data-tab="hunt"><a class="ch" href="#tab-hunt">Hunting</a>
-      <ul class="sub"><li><a href="#history">Where it hunted</a></li><li><a href="#open">Open to you</a></li><li><a href="#share">Sharing exp</a></li></ul></li>
+      <ul class="sub"><li><a href="#spots">Exp spots</a></li><li><a href="#history">Where it hunted</a></li><li><a href="#open">Open to you</a></li><li><a href="#share">Sharing exp</a></li></ul></li>
     <li data-tab="progress"><a class="ch" href="#tab-progress">Progress</a>
       <ul class="sub"><li><a href="#levels">Levels</a></li><li><a href="#log">Hunt log</a></li><li><a href="#bestiary">Bestiary</a></li><li><a href="#bosstiary">Bosstiary</a></li><li><a href="#quests">Quests</a></li><li><a href="#timeline">Timeline</a></li></ul></li>
     <li data-tab="ref"><a class="ch" href="#tab-ref">Reference</a>
@@ -468,11 +469,11 @@ table.crt td.neu { color: var(--muted); }
   <div class="status">
     <span class="pill good">Bought Nov 15 for 50,000 TC</span>
     <span class="pill good">Moved Celesta → Refugia, renamed</span>
-    <span class="pill gold">Gold 9,997,666 (Nov 24)</span>
-    <span class="pill bad">6,506 charm points unspent</span>
+    <span class="pill gold">Gold 12,451,256 (Nov 29)</span>
+    <span class="pill">506 charm points free</span>
     <span class="pill bad">‼ Winter Update Nov 30 changes the Wheel and gems</span>
     <span class="pill gold">Wheel: 1,196 points · build A from Nov 30</span>
-    <span class="pill good">Main set: Sanguine Crossbow, Moonsilver Trail Hood, Soulshell</span>
+    <span class="pill good">Main set: Sanguine Crossbow, Moonsilver Trail Hood, Ghost Chestplate</span>
     <span class="pill gold">All 24 Powerful imbuements unlocked</span>
     <span class="pill gold">18,925 boss points · 181 bosses mastered</span>
     <span class="pill">Died Nov 27 at 1215 (vexclaw) · blessings rebought</span>
@@ -560,7 +561,7 @@ table.crt td.neu { color: var(--muted); }
   </div>
   <ol class="todo">
     <li class="urgent"><div><p><b>Spend the 6,506 free charm points.</b> Only six charms are set: Divine Wrath, Freeze and Zap as majors, Vampiric Embrace, Void's Call and Fatal Hold as minors, all on Vexclaws, Dark Torturers and Hellflayers. Low Blow, Overpower, Overflux, Carnage and the rest sit empty. Put them on the creatures of the spot you'll farm. See <a href="#systems">charms</a>.</p></div></li>
-    <li class="urgent"><div><p><b>Hunt in the main set:</b> Sanguine Crossbow, Moonsilver Trail Hood, Soulshell, Falcon Greaves and Winged Boots, and the Flamingo amulet and Alicorn ring while they last. Distance +22 from items. At 11:34 you stood in the depot without a weapon or helmet and in the Unerring, whose imbuements have about 1.5 h left. See <a href="#gear">Equipment</a>.</p></div></li>
+    <li class="urgent"><div><p><b>Hunt in the set of your spot:</b> Sanguine Crossbow, Moonsilver Trail Hood, Ghost Chestplate, Falcon Greaves, then boots, amulet and ring by element (the Soulshell is gone). See <a href="#sets">Sets by element</a>. At 11:34 you stood in the depot without a weapon or helmet and in the Unerring, whose imbuements have about 1.5 h left. See <a href="#gear">Equipment</a>.</p></div></li>
     <li><div><p><b>Give the Soulpiercer a Vampirism</b> if you'll use it for death spawns; its third slot is empty.</p></div></li>
     <li class="urgent"><div><p><b>‼ On Nov 30 set up Wheel build A.</b> Vessel Resonance and gem domains disappear and you get up to 8 gems. My search of every wheel puts build A (four Revelations, Ethereal Barrage II, Strong Ethereal Spear II, 5 gems) about 3.7 points above your current exp. See <a href="#winter">Wheel after Nov 30</a>.</p></div></li>
     <li><div><p><b>The Way of the Monk is still open.</b> It gives +10 Wheel points. Ven Vil has 1,196 points; 1,206 would let build A reach distance +3.</p></div></li>
@@ -654,29 +655,28 @@ table.crt td.neu { color: var(--muted); }
       <tbody>
         <tr><td class="slot">Weapon</td><td class="name">Sanguine Crossbow</td><td>Atk +10, Hit +7%, range 6, distance +3, <span class="el fire">fire +6%</span>. Classification 4, level 600, 47 oz. Proficiency 7 of 7, so every perk is on</td><td>Powerful Vampirism, Void, Strike (13:25 h)</td><td><span class="pill good">Main</span> <span class="small muted">strongest weapon you have</span></td></tr>
         <tr><td class="slot">Helmet</td><td class="name">Moonsilver Trail Hood</td><td>Arm 12, distance +4, holy magic level +2, <span class="el phys">physical +6%</span> <span class="el earth">earth +10%</span>. Divine Barrage +8% critical extra damage. Classification 4, level 800, 12 oz</td><td>Powerful Void, Intricate Epiphany (14:16 h)</td><td><span class="pill good">Main</span> <span class="small muted">Powerful Epiphany would give +4 magic level instead of +2</span></td></tr>
-        <tr><td class="slot">Armor</td><td class="name">Soulshell</td><td>Arm 18, distance +4, <span class="el phys">physical +3%</span> <span class="el fire">fire +15%</span>. Classification 4, level 400, 123 oz</td><td>Powerful Snake Skin (<span class="el earth">earth +15%</span>, 13:26 h), Powerful Vampirism (12:10 h)</td><td><span class="pill good">Main</span> <span class="small muted">most distance and armor of your four</span></td></tr>
+        <tr><td class="slot">Armor</td><td class="name">Ghost Chestplate</td><td>Arm 17, distance +2, <span class="el phys">physical +3%</span>. Two slots</td><td>Vampirism (17:19 h on Nov 24) + the spot's protection: Dragon Hide on the seal</td><td><span class="pill good">Main</span> <span class="small muted">the Soulshell is gone (Nov 29); see <a href="#sets">Sets by element</a></span></td></tr>
         <tr><td class="slot">Legs</td><td class="name">Falcon Greaves</td><td>Arm 10, distance +3, sword, club, axe +3, <span class="el phys">physical +7%</span> <span class="el ice">ice +7%</span>. Classification 4, level 300, 36 oz</td><td>no slots</td><td><span class="pill good">Main</span> <span class="pill good">worn Nov 29</span></td></tr>
         <tr><td class="slot">Boots</td><td class="name">Winged Boots</td><td>Arm 2, speed +15, distance +1, <span class="el earth">earth +7%</span>. Classification 3, level 220, 12 oz</td><td><b>Empty slot</b></td><td><span class="pill good">worn Nov 29</span> <span class="small muted">imbue: Vibrancy or Swiftness</span></td></tr>
-        <tr><td class="slot">Amulet</td><td class="name">Enchanted Flamingo Amulet of Precision</td><td>Arm 4, distance +4, holy magic level +1, <span class="el phys">physical +5%</span> <span class="el fire">fire +14%</span>. 1 h 45 min left at 12:06</td><td>—</td><td><span class="pill good">While it lasts</span> <span class="small muted">then a Collar of Blue Plasma (19 of them)</span></td></tr>
-        <tr><td class="slot">Ring</td><td class="name">Charged Alicorn Ring</td><td>Distance +3, magic level +1, holy magic level +1, <span class="el fire">fire</span> <span class="el earth">earth</span> <span class="el energy">energy</span> <span class="el ice">ice</span> <span class="el holy">holy</span> <span class="el death">death</span> +4% each. 3 h left at 12:06</td><td>—</td><td><span class="pill good">While it lasts</span> <span class="small muted">then a Ring of Blue Plasma (19)</span></td></tr>
+        <tr><td class="slot">Amulet</td><td class="name">Collar of Blue Plasma</td><td>Distance +4, magic level +2, 30 min each (19 at the auction)</td><td>—</td><td><span class="pill good">Main</span> <span class="small muted">the Flamingo amulet has run out</span></td></tr>
+        <tr><td class="slot">Ring</td><td class="name">Ring of Blue Plasma</td><td>Distance +3, magic level +1, 30 min each (19 at the auction)</td><td>—</td><td><span class="pill good">Main</span> <span class="small muted">the Alicorn ring has run out</span></td></tr>
         <tr><td class="slot">Quiver · extra</td><td class="name">not looked at</td><td>The quiver held 800 ammunition at 11:34</td><td>—</td><td><span class="pill">Send a Look</span></td></tr>
       </tbody>
     </table>
   </div>
   <div class="grid2">
     <div class="card">
-      <h3>The main set adds up to <span class="tag">items only, without the Wheel</span></h3>
+      <h3>The main set adds up to <span class="tag">items and imbuements, without the Wheel</span></h3>
       <div class="totals" style="margin-top:0">
-        <div><b>+22</b><span>Distance</span></div>
-        <div><b>+4</b><span>Holy magic level</span></div>
-        <div><b>+1</b><span>Magic level</span></div>
-        <div><b>19.4%</b><span>Physical</span></div>
-        <div><b>34.0%</b><span>Fire</span></div>
-        <div><b>31.7%</b><span>Earth</span></div>
-        <div><b>10.7%</b><span>Ice</span></div>
-        <div><b>4%</b><span>Energy, holy, death</span></div>
+        <div><b>+20</b><span>Distance</span></div>
+        <div><b>+3</b><span>Magic level</span></div>
+        <div><b>+2</b><span>Holy magic level</span></div>
+        <div><b>15.2%</b><span>Physical</span></div>
+        <div><b>20.1%</b><span>Fire (with Dragon Hide)</span></div>
+        <div><b>16.3%</b><span>Earth</span></div>
+        <div><b>7%</b><span>Ice</span></div>
       </div>
-      <p class="small">Distance: crossbow 3, hood 4, Soulshell 4, greaves 3, boots 1, amulet 4, ring 3. Protections multiply in Tibia rather than add (your Cyclopedia shows 3% + 7% as 9.79%), so these are the in-game values. Without the Flamingo amulet and the Alicorn ring: distance +15, physical 15.2%, fire 20.1%.</p>
+      <p class="small">Distance: crossbow 3, hood 4, Ghost Chestplate 2, greaves 3, boots 1, Collar 4, Ring 3. Protections multiply in Tibia rather than add (your Cyclopedia shows 3% + 7% as 9.79%). For the seal, the Physical set swaps Winged Boots and the Collar for Soulstalkers and the Foxtail: physical 23.5%, distance −4.</p>
     </div>
     <div class="card">
       <h3>What the main set costs <span class="tag">Refugia prices, Sep 14</span></h3>
@@ -684,32 +684,11 @@ table.crt td.neu { color: var(--muted); }
         <div><b>~208k</b><span>Per hour of hunting</span></div>
         <div><b>86k</b><span>Crossbow</span></div>
         <div><b>48k</b><span>Hood</span></div>
-        <div><b>74k</b><span>Soulshell</span></div>
+        <div><b>74k</b><span>Armor</span></div>
       </div>
-      <p class="small">Seven imbuements wear down while you hunt (20 h each, paused in protection zones). Plus about 33.5k per hour for a Collar and Ring of Blue Plasma once the Flamingo amulet and the Alicorn ring run out. A spot has to beat this on the Hunt Analyser balance to break even.</p>
+      <p class="small">Seven imbuements wear down while you hunt (20 h each, paused in protection zones). Plus about 33.5k per hour for a Collar and Ring of Blue Plasma. A spot has to beat this on the Hunt Analyser balance to break even.</p>
     </div>
   </div>
-  <details class="fold-tbl" open>
-  <summary>Swaps by damage type</summary>
-  <div class="scroll">
-    <table class="t-wide">
-      <thead><tr><th>Spawn hits with</th><th>Swap</th><th>What it gives</th><th>What you lose</th></tr></thead>
-      <tbody>
-        <tr><td><span class="el energy">energy</span></td><td class="name">Unerring Dragon Scale Armor</td><td>Arm 17, distance +3, holy magic level +1, energy +10%, Strong Ethereal Spear +4% life leech; Powerful Lich Shroud (death +10%) and Vampirism</td><td>Distance 1, fire 15% and the Snake Skin; earth −5%. <b>Its imbuements had only 1:22 h and 1:33 h left</b></td></tr>
-        <tr><td><span class="el energy">energy</span></td><td class="name">Prismatic Necklace · Enchanted Pendulet · Void Boots</td><td>Necklace: physical +10%, energy +15% (749 charges). Pendulet: distance +3, physical +5%, energy +18% (47 min left). Void Boots: energy +10%, speed +30 (28 min left)</td><td>Amulet or boots distance</td></tr>
-        <tr><td><span class="el ice">ice</span></td><td class="name">Embrace of Nature</td><td>Arm 16, distance +4, ice +11%, 24 oz (99 oz lighter); Powerful Vampirism (13:47 h)</td><td>Fire 15%, the Snake Skin, energy −3%. One slot only</td></tr>
-        <tr><td><span class="el fire">fire</span></td><td class="name">Falcon Coif</td><td>Fire +10%, shielding +2; Powerful Void, Intricate Epiphany (18:21 h)</td><td>Distance 2, holy magic level 2, physical 3%, earth 10%, the Divine Barrage augment. Only for very heavy fire</td></tr>
-        <tr><td><span class="el holy">holy</span></td><td class="name">Soulbleeder</td><td>Atk +8, Hit +5%, distance +3, holy +7%; Powerful Strike, Void, Vampirism (11:57 h). Proficiency 4 of 7</td><td>Atk 2, Hit 2%, fire 6%, the crossbow's maxed proficiency</td></tr>
-        <tr><td><span class="el death">death</span></td><td class="name">Soulpiercer</td><td>Atk +9, Hit +6%, distance +3, death +7%; Powerful Strike and Void (10:21 h)</td><td><b>No Vampirism: its third slot is empty</b>, and it had no proficiency at the auction</td></tr>
-        <tr><td><span class="el earth">earth</span></td><td class="name">Enchanted Sleep Shawl</td><td>Distance +3, physical +7%, earth +24% (19 min left)</td><td>Amulet distance 1, holy magic level 1, fire 14%</td></tr>
-        <tr><td>any element, cheaply</td><td class="name">Ghost Chestplate ×2</td><td>Arm 17, distance +2, physical +3%; two slots: Vampirism plus the spot's protection (one already has Cloud Fabric for energy)</td><td>Distance 2 and fire 15% against the Soulshell, but you don't pay for the Soulshell's Snake Skin on spawns that don't need it</td></tr>
-        <tr><td><span class="el ld">life drain</span></td><td class="name">Greater Garlic Necklace</td><td>Life drain +50% (263 charges)</td><td>The amulet's distance and protections</td></tr>
-        <tr><td><span class="el phys">physical</span></td><td class="name">Foxtail Amulet · Prismatic Ring · Might Ring</td><td>Foxtail: physical +5%, no timer. Prismatic Ring: 51 min left. Might Ring: +20% to everything, 20 charges: keep it for emergencies</td><td>Ring distance and magic level</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="small muted">Also in the bag: Rainbow Necklace (physical +3%, fire +6%, ice −5%), Butterfly Ring (death +3%), a brand-new Time Ring.</p>
-  </details>
   <details class="fold-tbl">
   <summary>Former Veritass items: yours since the Nov 28 sale</summary>
   <div class="scroll">
@@ -748,6 +727,90 @@ table.crt td.neu { color: var(--muted); }
         <div><b>5%</b><span>Life drain</span></div>
       </div>
       <p class="small">From equipment: earth 2.35%, energy 10%, ice 4.3%, death 3%; from the Wheel: earth, energy 1% each and ice 2%; from an imbuement: death 10%. Armor 33, defence 5, mitigation 1.92% (1.3% from shielding × 147.8% from the Wheel).</p>
+    </div>
+  </div>
+</section>
+
+<section id="sets">
+  <div class="sec-head">
+    <div class="eyebrow">Your items (Look texts Nov 24, Soulshell gone Nov 29) · item stats: TibiaWiki · Powerful protection imbuement +15%</div>
+    <h2>Sets by element</h2>
+  </div>
+  <p class="lede">One set per damage type, built from what you own. The Ghost Chestplate is the base armor of every set: Vampirism stays, the second slot takes the protection of the spot. Protections below multiply like in your Cyclopedia; items and imbuements only, without the Wheel and gems.</p>
+  <div class="grid3">
+    <div class="card">
+      <h3><span class="el phys">Physical</span> <span class="tag">distance +16</span></h3>
+      <p class="small"><b>For:</b> Grounds of Damnation (your DT seal), Grounds of Destruction, Upper Roshamuul</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Weapon</div><div><div class="name">Sanguine Crossbow</div><div class="small muted">Vampirism, Void, Strike</div></div></div><div class="set-row"><div class="slot">Helmet</div><div><div class="name">Moonsilver Trail Hood</div><div class="small muted">Void, Epiphany</div></div></div><div class="set-row"><div class="slot">Armor</div><div><div class="name">Ghost Chestplate</div><div class="small muted">Vampirism + <b>Dragon Hide</b> (fire is your 2nd damage type on the seal)</div></div></div><div class="set-row"><div class="slot">Legs</div><div><div class="name">Falcon Greaves</div><div class="small muted">no slots</div></div></div><div class="set-row"><div class="slot">Boots</div><div><div class="name">Pair of Soulstalkers</div><div class="small muted"><b>to buy</b>; until then Winged Boots</div></div></div><div class="set-row"><div class="slot">Amulet</div><div><div class="name">Foxtail Amulet</div><div class="small muted">no timer</div></div></div><div class="set-row"><div class="slot">Ring</div><div><div class="name">Ring of Blue Plasma</div><div class="small muted">distance +3, magic level +1</div></div></div></div>
+      <div class="set-res"><span class="el phys">physical 23.5%</span><span class="el fire">fire 20.1%</span><span class="el earth">earth 10%</span><span class="el ice">ice 7%</span></div>
+    </div>
+    <div class="card">
+      <h3><span class="el phys">Physical, heavy pulls</span> <span class="tag">distance +13</span></h3>
+      <p class="small"><b>For:</b> Big Vexclaw waves, a bad respawn, low HP days</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Same as Physical, but</div><div><div class="name"></div></div></div><div class="set-row"><div class="slot">Amulet</div><div><div class="name">Prismatic Necklace</div><div class="small muted">physical +10%, energy +15%, 750 charges</div></div></div><div class="set-row"><div class="slot">Ring</div><div><div class="name">Prismatic Ring</div><div class="small muted">physical +10%, energy +8%, 60 min</div></div></div></div>
+      <div class="set-res"><span class="el phys">physical 34.7%</span><span class="el energy">energy 21.8%</span><span class="el fire">fire 20.1%</span><span class="el earth">earth 10%</span><span class="el ice">ice 7%</span></div>
+    </div>
+    <div class="card">
+      <h3><span class="el fire">Fire</span> <span class="tag">distance +16</span></h3>
+      <p class="small"><b>For:</b> Grounds of Fire, Dwelling of the Forgotten (magma creatures)</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Weapon</div><div><div class="name">Sanguine Crossbow</div><div class="small muted">fire +6%</div></div></div><div class="set-row"><div class="slot">Helmet</div><div><div class="name">Moonsilver Trail Hood</div><div class="small muted">or Falcon Coif (fire +10%) for very heavy fire: −2 distance</div></div></div><div class="set-row"><div class="slot">Armor</div><div><div class="name">Ghost Chestplate</div><div class="small muted">Vampirism + <b>Dragon Hide</b></div></div></div><div class="set-row"><div class="slot">Legs</div><div><div class="name">Falcon Greaves</div></div></div><div class="set-row"><div class="slot">Boots</div><div><div class="name">Pair of Soulstalkers</div></div></div><div class="set-row"><div class="slot">Amulet</div><div><div class="name">Magma Amulet</div><div class="small muted">fire +20%, ice −10%, 200 charges</div></div></div><div class="set-row"><div class="slot">Ring</div><div><div class="name">Ring of Blue Plasma</div></div></div></div>
+      <div class="set-res"><span class="el fire">fire 36.1%</span><span class="el phys">physical 19.4%</span><span class="el earth">earth 10%</span><span class="el ice">ice -2.3%</span></div>
+    </div>
+    <div class="card">
+      <h3><span class="el death">Death</span> <span class="tag">distance +17</span></h3>
+      <p class="small"><b>For:</b> Grounds of Undeath, True Asuras</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Weapon</div><div><div class="name">Soulpiercer</div><div class="small muted">death +7%; <b>give it Vampirism</b> (3rd slot empty)</div></div></div><div class="set-row"><div class="slot">Helmet</div><div><div class="name">Moonsilver Trail Hood</div></div></div><div class="set-row"><div class="slot">Armor</div><div><div class="name">Ghost Chestplate</div><div class="small muted">Vampirism + <b>Lich Shroud</b></div></div></div><div class="set-row"><div class="slot">Legs</div><div><div class="name">Falcon Greaves</div></div></div><div class="set-row"><div class="slot">Boots</div><div><div class="name">Pair of Soulstalkers</div></div></div><div class="set-row"><div class="slot">Amulet</div><div><div class="name">Collar of Blue Plasma</div><div class="small muted">distance +4, magic level +2</div></div></div><div class="set-row"><div class="slot">Ring</div><div><div class="name">Butterfly Ring</div><div class="small muted">death +3%</div></div></div></div>
+      <div class="set-res"><span class="el death">death 23.3%</span><span class="el phys">physical 19.4%</span><span class="el earth">earth 10%</span><span class="el ice">ice 7%</span></div>
+    </div>
+    <div class="card">
+      <h3><span class="el energy">Energy</span> <span class="tag">distance +12</span></h3>
+      <p class="small"><b>For:</b> Deeper Ingol (physical + energy), Library energy section</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Weapon</div><div><div class="name">Sanguine Crossbow</div></div></div><div class="set-row"><div class="slot">Helmet</div><div><div class="name">Moonsilver Trail Hood</div></div></div><div class="set-row"><div class="slot">Armor</div><div><div class="name">Ghost Chestplate #2</div><div class="small muted">already has Vampirism + <b>Cloud Fabric</b></div></div></div><div class="set-row"><div class="slot">Legs</div><div><div class="name">Falcon Greaves</div></div></div><div class="set-row"><div class="slot">Boots</div><div><div class="name">Void Boots</div><div class="small muted">energy +10%, timed; Soulstalkers when it runs out</div></div></div><div class="set-row"><div class="slot">Amulet</div><div><div class="name">Prismatic Necklace</div><div class="small muted">or Enchanted Pendulet (energy +18%, distance +3)</div></div></div><div class="set-row"><div class="slot">Ring</div><div><div class="name">Prismatic Ring</div><div class="small muted">physical +10%, energy +8%</div></div></div></div>
+      <div class="set-res"><span class="el energy">energy 40.2%</span><span class="el phys">physical 31.3%</span><span class="el earth">earth 10%</span><span class="el ice">ice 7%</span><span class="el fire">fire 6%</span></div>
+    </div>
+    <div class="card">
+      <h3><span class="el earth">Earth</span> <span class="tag">distance +19</span></h3>
+      <p class="small"><b>For:</b> Library earth section, Warzone 3 (Gnomegate Crystal Dungeon)</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Weapon</div><div><div class="name">Sanguine Crossbow</div></div></div><div class="set-row"><div class="slot">Helmet</div><div><div class="name">Moonsilver Trail Hood</div><div class="small muted">earth +10%</div></div></div><div class="set-row"><div class="slot">Armor</div><div><div class="name">Ghost Chestplate</div><div class="small muted">Vampirism + <b>Snake Skin</b></div></div></div><div class="set-row"><div class="slot">Legs</div><div><div class="name">Falcon Greaves</div></div></div><div class="set-row"><div class="slot">Boots</div><div><div class="name">Winged Boots</div><div class="small muted">earth +7%</div></div></div><div class="set-row"><div class="slot">Amulet</div><div><div class="name">Enchanted Sleep Shawl</div><div class="small muted">earth +24%, timed; Collar when it runs out</div></div></div><div class="set-row"><div class="slot">Ring</div><div><div class="name">Ring of Blue Plasma</div></div></div></div>
+      <div class="set-res"><span class="el earth">earth 45.9%</span><span class="el phys">physical 21.1%</span><span class="el ice">ice 7%</span><span class="el fire">fire 6%</span></div>
+    </div>
+    <div class="card">
+      <h3><span class="el ice">Ice</span> <span class="tag">distance +20</span></h3>
+      <p class="small"><b>For:</b> Library ice section, Cave Chimeras</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Weapon</div><div><div class="name">Sanguine Crossbow</div></div></div><div class="set-row"><div class="slot">Helmet</div><div><div class="name">Moonsilver Trail Hood</div></div></div><div class="set-row"><div class="slot">Armor</div><div><div class="name">Ghost Chestplate</div><div class="small muted">Vampirism + <b>Quara Scale</b>. Embrace of Nature gives ice 11% and +2 distance but only one slot</div></div></div><div class="set-row"><div class="slot">Legs</div><div><div class="name">Falcon Greaves</div><div class="small muted">ice +7%</div></div></div><div class="set-row"><div class="slot">Boots</div><div><div class="name">Pair of Soulstalkers</div></div></div><div class="set-row"><div class="slot">Amulet</div><div><div class="name">Collar of Blue Plasma</div></div></div><div class="set-row"><div class="slot">Ring</div><div><div class="name">Ring of Blue Plasma</div></div></div></div>
+      <div class="set-res"><span class="el ice">ice 21%</span><span class="el phys">physical 19.4%</span><span class="el earth">earth 10%</span><span class="el fire">fire 6%</span></div>
+    </div>
+    <div class="card">
+      <h3><span class="el holy">Holy</span> <span class="tag">distance +20</span></h3>
+      <p class="small"><b>For:</b> Rare on your spots; spawns with holy casters</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Weapon</div><div><div class="name">Soulbleeder</div><div class="small muted">holy +7%; Strike, Void, Vampirism</div></div></div><div class="set-row"><div class="slot">Armor</div><div><div class="name">Ghost Chestplate</div><div class="small muted">Vampirism + <b>Demon Presence</b></div></div></div><div class="set-row"><div class="slot">Rest</div><div><div class="name">as Ice, Collar and Ring of Blue Plasma</div></div></div></div>
+      <div class="set-res"><span class="el holy">holy 21%</span><span class="el phys">physical 19.4%</span><span class="el earth">earth 10%</span><span class="el ice">ice 7%</span></div>
+    </div>
+    <div class="card">
+      <h3><span class="el ld">Life drain</span> <span class="tag">distance +16</span></h3>
+      <p class="small"><b>For:</b> Upper Roshamuul (Frazzlemaw beams), Undead Dragons</p>
+      <div class="set-rows"><div class="set-row"><div class="slot">Same as Physical, but</div><div><div class="name"></div></div></div><div class="set-row"><div class="slot">Armor</div><div><div class="name">Ghost Chestplate</div><div class="small muted">Vampirism + <b>Lich Shroud</b></div></div></div><div class="set-row"><div class="slot">Amulet</div><div><div class="name">Greater Garlic Necklace</div><div class="small muted">life drain +50%, 263 charges</div></div></div></div>
+      <div class="set-res"><span class="el ld">life drain 50%</span><span class="el phys">physical 19.4%</span><span class="el death">death 15%</span><span class="el earth">earth 10%</span><span class="el ice">ice 7%</span><span class="el fire">fire 6%</span></div>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Imbuements per slot</h3>
+      <ul class="small">
+        <li><b>Crossbow / Soulpiercer / Soulbleeder:</b> Vampirism, Void, Strike. The Soulpiercer is missing Vampirism.</li>
+        <li><b>Helmet:</b> Void, Epiphany (Intricate now; Powerful gives +4 magic level instead of +2).</li>
+        <li><b>Armor:</b> Vampirism + one protection: Dragon Hide (fire), Lich Shroud (death), Cloud Fabric (energy), Snake Skin (earth), Quara Scale (ice), Demon Presence (holy). Physical has no armor imbuement: it comes from items.</li>
+        <li><b>Boots:</b> Swiftness (speed) or Vibrancy (against paralysis). Winged Boots' slot is empty.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Buy first <span class="tag">for: own all sets cheaply</span></h3>
+      <ul class="small">
+        <li><b>Pair of Soulstalkers:</b> physical +5% in 6 of the 9 sets; physical is 62.5% of what hits you on the seal.</li>
+        <li><b>Vampirism on the Soulpiercer:</b> without it the death set has no life leech from the weapon.</li>
+        <li><b>A third Ghost Chestplate</b> only if swapping protections costs you too much: each change re-buys an imbuement.</li>
+      </ul>
+      <p class="small muted">Your Nov 24 Cyclopedia showed the Unerring's Lich Shroud as death 10%, not 15%: check one protection in game before trusting the totals to the point.</p>
     </div>
   </div>
 </section>
@@ -946,7 +1009,7 @@ table.crt td.neu { color: var(--muted); }
 
 <section id="systems">
   <div class="sec-head">
-    <div class="eyebrow">Auction, Nov 15 · charms from your Nov 24 screenshots · blessing prices from the Veritass archive page's formula</div>
+    <div class="eyebrow">Auction, Nov 15 · charms from your Nov 24 and Nov 29 screenshots · blessing prices from the Veritass archive page's formula</div>
     <h2>Blessings, charms &amp; prey</h2>
   </div>
   <div class="grid2">
@@ -970,7 +1033,7 @@ table.crt td.neu { color: var(--muted); }
       </dl>
     </div>
   </div>
-  <h3 class="tbl-h">Charms in use <span class="tag">your Charms screenshots, Nov 24, 11:39–11:40</span></h3>
+  <h3 class="tbl-h">Charms in use <span class="tag">majors: your screenshots Nov 29, 21:08 · minors: Nov 24</span></h3>
   <div class="scroll">
     <table class="t-mid">
       <thead><tr><th>Charm</th><th>Type</th><th>Creature</th><th>Effect now</th></tr></thead>
@@ -978,13 +1041,14 @@ table.crt td.neu { color: var(--muted); }
         <tr><td class="name">Divine Wrath</td><td>Major</td><td>Vexclaw</td><td>11% chance of holy damage equal to 5% of the target's starting HP · fully upgraded</td></tr>
         <tr><td class="name">Freeze</td><td>Major</td><td>Dark Torturer</td><td>11% chance of ice damage equal to 5% of starting HP · fully upgraded</td></tr>
         <tr><td class="name">Zap</td><td>Major</td><td>Hellflayer</td><td>Energy version of the same</td></tr>
+        <tr><td class="name">Low Blow</td><td>Major</td><td>Grimeleech</td><td>Extra critical hit chance (9% at grade 3). <b>Better on Vexclaw</b>, swapped with Divine Wrath: Vexclaws are in every pull, Grimeleeches deal 1.2% of your damage taken. Two clears, about 182k gp</td></tr>
         <tr><td class="name">Vampiric Embrace</td><td>Minor</td><td>Hellflayer</td><td>Life leech +3.2% · fully upgraded</td></tr>
         <tr><td class="name">Void's Call</td><td>Minor</td><td>Vexclaw</td><td>Mana leech +1.6% · fully upgraded</td></tr>
         <tr><td class="name">Fatal Hold</td><td>Minor</td><td>Dark Torturer</td><td>30% chance to stop fleeing for 30 s · 45% for 150 echoes</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="small">Points: <b>6,506 free of 15,806</b>, echoes 100 of 1,150. Empty majors on the screen: Carnage, Curse, Dodge, Enflame, Low Blow, Overflux, Overpower, Parry, Poison. Empty minors: Adrenaline Burst, Bless, Cleanse, Cripple, Gut, Numb, Scavenge, Void Inversion. Clearing one charm costs 91,050 gp, resetting all 9,265,500 gp.</p>
+  <p class="small">Points on Nov 29, 21:08: <b>506 free of 15,806</b> (6,000 spent that evening), echoes 450 of 1,500. Each creature holds one major and one minor, so the seal's four creatures are full. Empty majors on the screen: Carnage, Curse, Dodge, Enflame, Overflux, Overpower, Parry, Poison. Empty minors: Adrenaline Burst, Bless, Cleanse, Cripple, Gut, Numb, Scavenge, Void Inversion. Clearing one charm costs 91,050 gp, resetting all 9,265,500 gp.</p>
   <details class="fold-tbl">
   <summary>Charms unlocked at the auction (19)</summary>
   <div class="scroll">
@@ -1048,6 +1112,31 @@ table.crt td.neu { color: var(--muted); }
   <h2 class="ch-t">Hunting</h2>
   <p>Where the previous owner hunted, what the finished quests open, and who you can share exp with. Spot guides come next, now that the gear is known.</p>
 </div>
+
+<section id="spots">
+  <div class="sec-head">
+    <div class="eyebrow">Solo Royal Paladin hunts from the Tibia Hunt YouTube channel (videos up to Nov 29, patch 15.32–15.33) · creatures: TibiaWiki · access: your bestiary and quests</div>
+    <h2>Exp spots for 1200+</h2>
+  </div>
+  <p class="lede">Raw exp and profit per hour as shown in each video, by other paladins at levels 1080 to 1487. Raw exp leaves out your boosts; their prey, charms and wheel differ from yours, so read the numbers as a ranking, not a promise.</p>
+  <div class="scroll">
+    <table class="t-wide">
+      <thead><tr><th>Spot</th><th>Video</th><th class="n">Raw exp/h</th><th class="n">Profit/h</th><th>Hits with</th><th>Your set</th><th>Access</th></tr></thead>
+      <tbody><tr><td class="name">Deeper Ingol (−3 and lower)</td><td><a href="https://www.youtube.com/watch?v=UY3d5DdTfuk" target="_blank" rel="noopener">RP 1280</a> · <a href="https://www.youtube.com/watch?v=ja7jDxQYXNU" target="_blank" rel="noopener">RP 1252, −3</a></td><td class="n">14kk · 11kk</td><td class="n">2.8kk · 2kk</td><td><span class="el phys">physical</span><span class="el energy">energy</span></td><td><a href="#sets">Energy</a></td><td><span class="pill good">yes</span> 21,934 Boar Men killed</td></tr><tr><td class="name">Upper Roshamuul</td><td><a href="https://www.youtube.com/watch?v=B7Q_qIs4L-w" target="_blank" rel="noopener">RP 1245</a></td><td class="n">10.8kk</td><td class="n">3.2kk</td><td><span class="el phys">physical</span><span class="el ld">life drain</span></td><td><a href="#sets">Physical + Garlic</a></td><td><span class="pill good">yes</span> 85,164 Frazzlemaws</td></tr><tr><td class="name">Grounds of Fire</td><td><a href="https://www.youtube.com/watch?v=ejWz5CSa4L0" target="_blank" rel="noopener">RP 1171</a> · <a href="https://www.youtube.com/watch?v=pwFl3qVmGxs" target="_blank" rel="noopener">RP 1487</a></td><td class="n">10.2kk · 10kk</td><td class="n">3.3kk · 4kk</td><td><span class="el phys">physical</span><span class="el fire">fire</span></td><td><a href="#sets">Fire</a></td><td><span class="pill good">yes</span> Hell Hub, like your seal; same charms minus Dark Torturer</td></tr><tr><td class="name">Grounds of Damnation <span class="pill gold">your DT seal</span></td><td><a href="https://www.youtube.com/watch?v=aJsXheqqeYo" target="_blank" rel="noopener">RP 1247</a></td><td class="n">9.8kk</td><td class="n">3.5kk</td><td><span class="el phys">physical 62.5%</span><span class="el fire">fire 19.4%</span></td><td><a href="#sets">Physical</a></td><td><span class="pill good">yes</span> you hunt here</td></tr><tr><td class="name">Grounds of Undeath</td><td><a href="https://www.youtube.com/watch?v=N8SwJVadok4" target="_blank" rel="noopener">RP 1174</a></td><td class="n">9.6kk</td><td class="n">2.9kk</td><td><span class="el phys">physical</span><span class="el death">death</span><span class="el ld">life drain</span></td><td><a href="#sets">Death</a></td><td><span class="pill good">yes</span> Hell Hub</td></tr><tr><td class="name">True Asuras</td><td><a href="https://www.youtube.com/watch?v=RuFp1lQgo4k" target="_blank" rel="noopener">RP 1485</a></td><td class="n">9kk</td><td class="n">2.8kk</td><td><span class="el phys">physical</span><span class="el death">death</span><span class="el fire">fire</span></td><td><a href="#sets">Death</a></td><td><span class="pill warn">check</span> Asura Vaults access</td></tr><tr><td class="name">Ferumbras Way · Ascendant Way</td><td><a href="https://www.youtube.com/watch?v=Ltfx2IymdFE" target="_blank" rel="noopener">RP 1221</a> · <a href="https://www.youtube.com/watch?v=tRqS-aZqCD0" target="_blank" rel="noopener">RP 1281</a></td><td class="n">7.9kk · 7.7kk</td><td class="n">2.9kk · 3kk</td><td><span class="small muted">not checked</span></td><td><a href="#sets">—</a></td><td><span class="pill good">yes</span> Ferumbras' Ascension done</td></tr><tr><td class="name">Gnomegate Crystal Dungeon (Warzone 3)</td><td><a href="https://www.youtube.com/watch?v=QP2EVgqzy3o" target="_blank" rel="noopener">RP 1454</a></td><td class="n">7.5kk</td><td class="n">2.4kk</td><td><span class="el earth">earth</span><span class="el phys">physical</span><span class="el ice">ice</span></td><td><a href="#sets">Earth</a></td><td><span class="pill warn">check</span> Bigfoot's Burden</td></tr><tr><td class="name">Secret Library, earth section</td><td><a href="https://www.youtube.com/watch?v=KsQuy2ya8aI" target="_blank" rel="noopener">RP 1080</a></td><td class="n">6.2kk</td><td class="n">1.3kk</td><td><span class="el earth">earth</span><span class="el phys">physical</span></td><td><a href="#sets">Earth</a></td><td><span class="pill good">yes</span> Library done</td></tr><tr><td class="name">Dwelling of the Forgotten <span class="pill gold">profit</span></td><td><a href="https://www.youtube.com/watch?v=EJjVGCl8c90" target="_blank" rel="noopener">RP 1210</a> · <a href="https://www.youtube.com/watch?v=M8w3-ApCa8Q" target="_blank" rel="noopener">RP 1428</a></td><td class="n">5kk · 4.7kk</td><td class="n">4.2kk · 7.2kk</td><td><span class="el fire">fire</span><span class="el ice">ice</span><span class="el holy">holy</span></td><td><a href="#sets">Fire or Ice</a></td><td><span class="pill warn">check</span> Warzone 9 access</td></tr></tbody>
+    </table>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Fastest exp: Deeper Ingol</h3>
+      <p class="small"><b>For:</b> the highest raw exp on the channel at your level (11–14kk), and your second Ghost Chestplate already has Cloud Fabric. <b>Against:</b> lower profit than the Hell grounds, your charms are set for the seal, and its six creatures are new for your charm points. <b>Pick it</b> when exp matters more than gold.</p>
+    </div>
+    <div class="card">
+      <h3>Exp + profit: Grounds of Fire or your seal</h3>
+      <p class="small"><b>For:</b> 9.8–10.2kk with 3.3–3.5kk profit, the same creatures your charms already cover, you know the spawn. <b>Against:</b> 1–4kk less raw exp than Ingol. <b>Pick it</b> for the balance of exp and gold; Grounds of Fire drops the Dark Torturers, so Freeze would sit idle there.</p>
+    </div>
+  </div>
+  <p class="small muted">Team hunts on the same channel: Claustrophobic Inferno ×4 (RP 1809) 17.7kk + 10kk, Rotten Wasteland ×4 (RP 1065) 12.5kk + 7.9kk, Library fire section ×4 (RP 1043) 12.3kk + 6.6kk. "Hits with" comes from TibiaWiki ability lists, except the seal, which is your Hunt Analyser of Nov 29.</p>
+</section>
 
 <section id="history">
   <div class="sec-head">
@@ -1125,10 +1214,6 @@ table.crt td.neu { color: var(--muted); }
         <tr><td class="name">Primal Ordeal · Ferumbras' Ascendant · The Dream Courts</td><td>Their boss areas</td><td>Ferumbras 3 (Expertise)</td></tr>
       </tbody>
     </table>
-  </div>
-  <div class="card">
-    <h3>Spot plan <span class="pill">next, after your first hunts on build A</span></h3>
-    <p class="small">Your charms already point at Vexclaws, Dark Torturers and Hellflayers. Once I know the gear I'll pick spots for 1214 and write them up as guides: what hits you, which set, which preset, expected exp and profit.</p>
   </div>
 </section>
 
@@ -1259,6 +1344,7 @@ table.crt td.neu { color: var(--muted); }
     <li class="death"><span class="when">Nov 27, 22:41</span>Died at level 1215 to a vexclaw.</li>
     <li><span class="when">Nov 28</span>Veritass sold for 1,031 TC; his gear stays on Ven Vil. Ven Vil is now the main character.</li>
     <li><span class="when">Nov 29, 02:50</span>All 66 gems read with their mods; level 1214 at 38%, Falcon Greaves, Winged Boots, Foxtail and Butterfly Ring worn.</li>
+    <li><span class="when">Nov 29, 21:08</span>Charm tests on the DT seal: Low Blow bought and put on Grimeleech, 506 charm points left. The Soulshell is gone; the Ghost Chestplate becomes the base armor of every set.</li>
     <li><span class="when">Nov 30</span>Winter Update: Vessel Resonance and gem domains go, up to 8 gems. See <a href="#winter">Wheel after Nov 30</a>.</li>
   </ol>
 </section>
