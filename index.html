@@ -464,7 +464,7 @@ table.crt td.neu { color: var(--muted); }
       <h1>Ven Vil</h1>
       <div class="voc">Royal Paladin · formerly Taktyczny Wojczek (Celesta)</div>
     </div>
-    <div class="lvl-badge" aria-label="Level 1214, 71 percent to 1215"><span>Level</span><b>1214</b><span>71% · Nov 30</span></div>
+    <div class="lvl-badge" aria-label="Level 1211 after two deaths on Nov 30"><span>Level</span><b>1211</b><span>Nov 30 · after 2 deaths</span></div>
   </div>
   <div class="status">
     <span class="pill good">Bought Nov 15 for 50,000 TC</span>
@@ -476,20 +476,20 @@ table.crt td.neu { color: var(--muted); }
     <span class="pill good">Main set: Crypt Spine, Falcon Coif, Unerring</span>
     <span class="pill gold">All 24 Powerful imbuements unlocked</span>
     <span class="pill gold">18,925 boss points · 181 bosses mastered</span>
-    <span class="pill">Died Nov 27 at 1215 (vexclaw) · blessings rebought</span>
+    <span class="pill bad">Died twice Nov 30 on the seal: 18:54 dark torturer, 19:23 vexclaw · rebuy blessings</span>
     <span class="pill">Stamina 40:33 · XP gain 150% (Nov 30)</span>
     <span class="pill">Goals: fast exp, profit, gear, build</span>
   </div>
   <div class="stats" aria-label="Character stats">
-    <div class="stat"><b>13,395</b><span>Hit points</span><i>Nov 30, 00:28, main set</i></div>
-    <div class="stat"><b>19,155</b><span>Mana</span><i>Max, Nov 30, 00:28, main set</i></div>
-    <div class="stat"><b>149</b><span>Distance</span><i>Nov 30 in the main set; 137 without gear (00:46); base 131 at the auction</i></div>
-    <div class="stat"><b>41</b><span>Magic level</span><i>Nov 30 in the main set; 38 base at the auction</i></div>
-    <div class="stat"><b>120</b><span>Shielding</span><i>Nov 30 in the main set; 115 base at the auction</i></div>
+    <div class="stat"><b>13,435</b><span>Hit points</span><i>Max, Nov 30, 19:23, hunting set with the new wheel</i></div>
+    <div class="stat"><b>18,765</b><span>Mana</span><i>Max, Nov 30, 19:23</i></div>
+    <div class="stat"><b>150</b><span>Distance</span><i>Nov 30, 19:23 while hunting; 137 without gear; base 131 at the auction</i></div>
+    <div class="stat"><b>42</b><span>Magic level</span><i>Nov 30, 19:23 while hunting; 38 base at the auction</i></div>
+    <div class="stat"><b>118</b><span>Shielding</span><i>Nov 30, 19:23; 115 base at the auction</i></div>
     <div class="stat"><b>5,858</b><span>Free capacity</span><i>Nov 30</i></div>
     <div class="stat"><b>1,453</b><span>Speed</span><i>Nov 30</i></div>
-    <div class="stat"><b>527</b><span>Attack value</span><i>232 flat + 45 equipment + 200 distance + 50 offensive tactics (Nov 30, stances off)</i></div>
-    <div class="stat good"><b>53% / 17.25%</b><span>Life / mana leech</span><i>50% and 16% from imbuements, 0.25% mana from the Wheel, 3% and 1% from an event bonus</i></div>
+    <div class="stat"><b>551</b><span>Attack value</span><i>Nov 30, 19:23 while hunting; damage and healing 249 (232 at 00:28, before the new wheel)</i></div>
+    <div class="stat good"><b>50% / 16.25%</b><span>Life / mana leech</span><i>Nov 30, 19:23 (the event bonus is over); crit 12% chance, +72% damage, onslaught 2.45%</i></div>
     <div class="stat"><b>506</b><span>Free charm points</span><i>Of 15,806 · echoes 450 of 1,500 (Nov 30)</i></div>
     <div class="stat"><b>1,196</b><span>Wheel points</span><i>Level − 50 + 32 bonus points</i></div>
     <div class="stat"><b>783</b><span>Achievement points</span><i>Regular 203 / 368, secret 101 / 204</i></div>
@@ -527,7 +527,7 @@ table.crt td.neu { color: var(--muted); }
         <li><label><input type="checkbox" data-sc="boss"><span><b>2. Bosstiary boss slots.</b></span></label></li>
         <li><label><input type="checkbox" data-sc="bars"><span><b>3. Action bars</b> with spells and potions, for the rotation.</span></label></li>
         <li><label><input type="checkbox" data-sc="profw"><span><b>4. Proficiency window</b>: received Nov 30, 00:46 for six weapons. Still open: what the other perks in Crypt Spine column 2 do (hover them).</span></label></li>
-        <li><label><input type="checkbox" data-sc="hunt"><span><b>5. Hunt Analyser after the first real hunt.</b> It starts the hunt log.</span></label></li>
+        <li><label><input type="checkbox" data-sc="hunt"><span><b>5. Hunt Analyser at the end of a hunt.</b> First one received Nov 30 (it ended in a death). Send the next one before you log out.</span></label></li>
       </ul>
       <p class="small muted">Goals (Nov 29): fast exp, profit, gear and build. Only your own sessions go into the hunt log.</p>
     </div>
@@ -556,13 +556,15 @@ table.crt td.neu { color: var(--muted); }
   </div>
   <ol class="todo">
     <li><div><p><b>Charms: the seal is full.</b> All four majors are fully upgraded (Divine Wrath on Vexclaw, Freeze on Dark Torturer, Zap on Hellflayer, Low Blow 9% on Grimeleech) and 506 points are left. The one change worth paying for: swap Low Blow and Divine Wrath so the crit sits on the Vexclaws (two clears, about 182k). See <a href="#systems">charms</a>.</p></div></li>
+    <li class="urgent"><div><p><b>Buy the blessings again before the next hunt.</b> You died twice on Nov 30, at 18:54 to a dark torturer and at 19:23 to a vexclaw, and each death uses all seven up. Level went 1214 → 1211. Henricus sells the five regular ones together; Blood and Heart of the Mountain separately. See <a href="#systems">blessings</a>.</p></div></li>
+    <li class="urgent"><div><p><b>Smaller pulls on the seal.</b> At 19:23 you had about ten vexclaws plus hellflayers and a dark torturer on you: 309,065 damage taken in 24 minutes, peaks of 5,384 per second against 13,435 HP. Vexclaws dealt 75% of it, 60% of all damage was physical. Pull 4–6 vexclaws, kill, then pull again; keep Strong Ethereal Spear and Divine Caldera for the pack, and step back to a corner when HP drops under 60%. See <a href="#log">Hunt log</a>.</p></div></li>
     <li class="urgent"><div><p><b>Renew Vampirism on the Unerring.</b> It has 1 h 37 min left (Nov 30, 00:28) and it is half of your 50% life leech from imbuements. Your main set since Nov 30: Crypt Spine, Falcon Coif, Unerring, Falcon Greaves, Winged Boots, Foxtail, Butterfly Ring, Naga Quiver. When the shared Sanguine Crossbow or Sanguine Bow and the Moonsilver Trail Hood are free, they're the stronger pick. See <a href="#gear">Equipment</a> and <a href="#sets">Sets by element</a>.</p></div></li>
     <li><div><p><b>Give the Soulpiercer a Vampirism</b> if you'll use it for death spawns; its third slot is empty.</p></div></li>
     <li class="urgent"><div><p><b>‼ Fix your Wheel presets.</b> The live game puts Strong Ethereal Spear in the bottom-right 3rd ring <b>middle</b>, so your A, B and C got only Strong Ethereal Spear I plus Divine Barrage, and A's Avatar of Light stayed locked. Rebuild them from the corrected cards, then put the gems in (all five vessels are still empty). See <a href="#winter">Wheel after Nov 30</a>.</p></div></li>
     <li><div><p><b>The Way of the Monk is still open.</b> It gives +10 Wheel points. Ven Vil has 1,196 points; 1,206 would let build A reach distance +3.</p></div></li>
-    <li><div><p><b>Eat before hunting.</b> Food showed 00:13 on Nov 30. Stamina 40:33, so you still get 150% exp.</p></div></li>
+    <li><div><p><b>Eat before hunting.</b> Food showed 00:00 at 19:23 on Nov 30, so you hunted without food regeneration. Stamina 41:11, so you still get 150% exp.</p></div></li>
     <li><div><p><b>Proficiency: the Sanguine weapons are far ahead.</b> Sanguine Bow and Crossbow are at 7 of 7 with +22% critical extra damage and +2% critical chance; your Crypt Spine is at 4 of 7 with none of that. Use a Sanguine weapon whenever it's free. On the Crypt Spine, check column 2: you took 10% of magic level (41) as spell damage, about +4; if one of the other perks there uses distance (149), it's worth about +15. See <a href="#prof">Proficiency</a>.</p></div></li>
-    <li><div><p><b>Keep 7/7 blessings.</b> Losing them at 1214 is expensive: all seven cost 781,050 gp at this level (five regular at 102,050 and Blood and Heart of the Mountain at 135,400). Henricus sells the five regular ones together for about 561,300 (you have The Inquisition). See <a href="#systems">blessings</a>.</p></div></li>
+    <li><div><p><b>Keep 7/7 blessings.</b> Losing them at 1211 is expensive: all seven cost 781,050 gp at this level (five regular at 102,050 and Blood and Heart of the Mountain at 135,400). Henricus sells the five regular ones together for about 561,300 (you have The Inquisition). See <a href="#systems">blessings</a>.</p></div></li>
     <li><div><p><b>Use the plasma that came with the character.</b> 19 Rings and 19 Collars of Blue Plasma: together distance +7 and magic level +3 for 30 minutes each, so about 9.5 hours of hunting, worth about 319k at the Sep 14 Refugia prices.</p></div></li>
     <li><div><p><b>Fatal Hold, next grade:</b> 225 echoes; you have 450 of 1,500. The game asked you to confirm it at 00:28; if you said yes, it's done.</p></div></li>
     <li><div><p><b>Finish the bestiaries one step away.</b> 22 creatures are at step 3 of 4, each worth charm points when completed. Several are common spawns: Frost Dragons, Lost Berserkers, Ogre Sages, Spiky Carnivors. See <a href="#bestiary">Bestiary</a>.</p></div></li>
@@ -1068,7 +1070,7 @@ table.crt td.neu { color: var(--muted); }
     <div class="card">
       <h3>Blessings <span class="tag">7/7 on Nov 30</span></h3>
       <p class="small">All seven plus Twist of Fate: Wisdom of Solitude, Spark of the Phoenix, Fire of the Suns, Spiritual Shielding, Embrace of Tibia, Heart of the Mountain, Blood of the Mountain. No Adventurer's Blessing (only below level 21).</p>
-      <p class="small"><b>Died Nov 27 at 1215 (vexclaw);</b> blessings rebought afterwards; the Cyclopedia shows 7/7 on Nov 30. Every death uses them up again.</p>
+      <p class="small"><b>Deaths:</b> Nov 27 at 1215 (vexclaw); Nov 30 at 18:54 at 1214 (dark torturer) and 19:23 at 1213 (vexclaw), all on the DT seal. Every death uses all blessings up, so <b>rebuy them now</b>. You were at 1211 afterwards, two levels down, which fits a death with blessings on.</p>
       <div class="calc">
         <div class="row"><label>Level<input type="number" id="blLvl" value="1214" min="1" max="3000"></label></div>
         <div class="out" id="blOut"></div>
@@ -1321,7 +1323,7 @@ table.crt td.neu { color: var(--muted); }
   <div class="card calc">
     <h3>How long to a level</h3>
     <div class="row">
-      <label>Your exp now<input type="number" id="pExp" value="29725347356" min="0" step="1000000"></label>
+      <label>Your exp now<input type="number" id="pExp" value="29452973000" min="0" step="1000000"></label>
       <label>Exp per day<input type="number" id="pRate" value="300000000" min="1" step="10000000"></label>
       <label>Target level<input type="number" id="pTarget" value="1300" min="2" max="3000"></label>
     </div>
@@ -1356,7 +1358,7 @@ table.crt td.neu { color: var(--muted); }
     <h2>Hunt log</h2>
   </div>
   <p class="lede">Empty until your first logged hunt. For each session I record spot, time, raw and real exp per hour, loot, supplies, balance and kills, and compare it with the Wheel preset and set you used.</p>
-  <div class="scroll"><table class="t-mid"><thead><tr><th>Date</th><th>Spot</th><th class="n">Time</th><th class="n">Raw exp/h</th><th class="n">Exp/h</th><th class="n">Balance/h</th><th>Preset · notes</th></tr></thead><tbody><tr><td colspan="7" class="muted">No sessions yet.</td></tr></tbody></table></div>
+  <div class="scroll"><table class="t-mid"><thead><tr><th>Date</th><th>Spot</th><th class="n">Time</th><th class="n">Raw exp/h</th><th class="n">Exp/h</th><th class="n">Balance/h</th><th>Preset · notes</th></tr></thead><tbody><tr><td>Nov 30, 18:59–19:23</td><td>DT seal −1 (Grounds of Damnation)</td><td class="n">0:24</td><td class="n">2,691,743</td><td class="n">4,037,583</td><td class="n">−164k</td><td>Wheel A after the update, set with Naga and Alicorn quivers. <b>Ended in a death</b>: loot 332,465, supplies 398,072, balance −65,607. Received 309,065 (physical 60%, fire 21.4%, energy 7.7%, life drain 6.4%, mana drain 2.3%, death 2.1%); vexclaw 75.1%, hellflayer 16.9%, dark torturer 6.7%, grimeleech 1.3%. Max 5,384 damage per second.</td></tr></tbody></table></div>
 </section>
 
 <section id="bosstiary">
@@ -1417,9 +1419,10 @@ table.crt td.neu { color: var(--muted); }
     <li><span class="when">Nov 30, 00:46</span>Proficiency window for six weapons: Sanguine Bow and Crossbow 7/7, Falcon Bow 5/5, Moonsilver Crossbow 5/7, Crypt Spine and Soulbleeder 4/7.</li>
     <li><span class="when">Nov 30, 01:00</span>Quest Log read to the end: still 47 finished, 0 hidden; Twenty Miles Beneath the Sea, Venore Daily Tasks, War Against the Hive and Within the Tides are open.</li>
     <li><span class="when">Nov 30, 01:13</span>Wheel "exp" preset checked before the update: all 1,196 points, Divine Empowerment 2, Gift of Life 1, Divine Caldera II, distance +2. Rated 7 of 10; build A after the server save.</li>
-    <li><span class="when">Nov 30, 12:10</span>Update live. Your presets A, B and C showed the preview was wrong in the bottom-right (Strong Ethereal Spear is the 3rd ring middle) and that Revelations count only full slices above the threshold; all three builds searched again.</li>
     <li><span class="when">Nov 30, 01:40</span>Winter Update scenarios: A stays the wheel for exp (seal, dangerous spots, team); new build C for bosses (Strong Ethereal Spear II, Ballistic Mastery, three Revelations at stage 2).</li>
-    <li><span class="when">Nov 30</span>Winter Update: Vessel Resonance and gem domains go, up to 8 gems. See <a href="#winter">Wheel after Nov 30</a>.</li>
+    <li><span class="when">Nov 30, server save</span>Winter Update: Vessel Resonance and gem domains go, up to 8 gems. See <a href="#winter">Wheel after Nov 30</a>.</li>
+    <li><span class="when">Nov 30, 12:10</span>Update live. Your presets A, B and C showed the preview was wrong in the bottom-right (Strong Ethereal Spear is the 3rd ring middle) and that Revelations count only full slices above the threshold; all three builds searched again.</li>
+    <li><span class="when">Nov 30, 18:54 and 19:23</span>Two deaths on the DT seal −1: a dark torturer at 1214, then a vexclaw at 1213 (20.0%) after 24 minutes in a pull of about ten vexclaws. Level 1211 afterwards. First Hunt Analyser logged.</li>
   </ol>
 </section>
 </div>
@@ -1622,7 +1625,7 @@ table.crt td.neu { color: var(--muted); }
   function expFor(L) { return Math.floor(50 * (L * L * L - 6 * L * L + 17 * L - 12) / 3); }
   function levelFor(x) { var L = 1; while (expFor(L + 1) <= x) L++; return L; }
   console.assert(levelFor(29549286913) === 1212 && expFor(1214) === 29672769900, "exp table");
-  var LV = [["Nov 15", 1212, 29549286913, "Auction (31.6% to 1213)"], ["Nov 24, 02:18", 1214, null, "tibia.com, last login"], ["Nov 24, 11:34", 1214, 29739360003, "Cyclopedia screenshot (90.6% to 1215)"], ["Nov 27, 22:41", 1215, null, "Died at 1215 to a vexclaw (tibia.com)"], ["Nov 29, 02:56", 1214, 29700833133, "Skills screenshot (38.2% to 1215), after the death"], ["Nov 30, 00:28", 1214, 29725347356, "Cyclopedia screenshot (71.5% to 1215)"]];
+  var LV = [["Nov 15", 1212, 29549286913, "Auction (31.6% to 1213)"], ["Nov 24, 02:18", 1214, null, "tibia.com, last login"], ["Nov 24, 11:34", 1214, 29739360003, "Cyclopedia screenshot (90.6% to 1215)"], ["Nov 27, 22:41", 1215, null, "Died at 1215 to a vexclaw (tibia.com)"], ["Nov 29, 02:56", 1214, 29700833133, "Skills screenshot (38.2% to 1215), after the death"], ["Nov 30, 00:28", 1214, 29725347356, "Cyclopedia screenshot (71.5% to 1215)"], ["Nov 30, 18:54", 1214, null, "Died at 1214 to a dark torturer (tibia.com)"], ["Nov 30, 19:23", 1213, 29614053611, "Death screenshot (20.0% to 1214), died to a vexclaw"], ["Nov 30, 20:11", 1211, null, "tibia.com after both deaths"]];
   document.getElementById("lvRows").innerHTML = LV.slice().reverse().map(function (r) { return "<tr><td>" + r[0] + '</td><td class="n">' + r[1] + '</td><td class="n">' + (r[2] ? n(r[2]) : "—") + "</td><td>" + r[3] + "</td></tr>"; }).join("");
   function projRender() {
     var x = Math.max(0, +document.getElementById("pExp").value || 0), rate = Math.max(1, +document.getElementById("pRate").value || 1), t = Math.max(2, Math.min(3000, +document.getElementById("pTarget").value || 1300));
