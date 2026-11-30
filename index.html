@@ -600,7 +600,7 @@ table.crt td.neu { color: var(--muted); }
       <ul>
         <li><label><input type="checkbox" data-ph="fam"><span><b>Paladin Familiar</b> (Emberwing) <button class="inc" type="button" data-w="utevo gran res sac">utevo gran res sac</button></span></label></li>
         <li><label><input type="checkbox" data-ph="rec"><span><b>Intense Recovery</b> <button class="inc" type="button" data-w="utura gran">utura gran</button> and <b>Haste</b> <button class="inc" type="button" data-w="utani hur">utani hur</button></span></label></li>
-        <li><label><input type="checkbox" data-ph="stance"><span><b>Stance on</b>, one at a time. <b>Sharpshooter</b> <button class="inc" type="button" data-w="utori con">utori con</button> for normal exp: +32% of your total distance, about 150 → 198. <b>Divine Defiance</b> <button class="inc" type="button" data-w="utori hur">utori hur</button> for Elite Bounty Tasks, big pulls and holy spawns: 12% dodge against monsters not next to you, 6% of distance as holy and healing magic level (about +9), and at low HP it raised your physical protection from 26.7% to 85.35% (Nov 30, 19:23).</span></label></li>
+        <li><label><input type="checkbox" data-ph="stance"><span><b>Stance on</b>, one at a time. <b>Sharpshooter</b> <button class="inc" type="button" data-w="utori con">utori con</button> for normal exp: +32% of your total distance, about 150 → 198. <b>Divine Defiance</b> <button class="inc" type="button" data-w="utori hur">utori hur</button> with <a href="#wheel-d">wheel D</a> for Elite Bounty Tasks, big pulls and holy spawns: 12% dodge against monsters not next to you, 6% of distance as holy and healing magic level (about +9), and at low HP it raised your physical protection from 26.7% to 85.35% (Nov 30, 19:23).</span></label></li>
         <li><label><input type="checkbox" data-ph="prey"><span><b>Prey</b> on the creature you farm most.</span></label></li>
         <li><label><input type="checkbox" data-ph="anal"><span><b>Reset</b> the Hunt, XP and Loot Analysers right before the first kill.</span></label></li>
       </ul>
@@ -899,6 +899,7 @@ table.crt td.neu { color: var(--muted); }
         <tr><td class="name">Exp in dangerous spots: Deeper Ingol, Upper Roshamuul</td><td><b style="color:var(--tr)">A</b></td><td><span class="el energy">energy</span> at Ingol, HP gems at Roshamuul</td><td>Still first when survival counts double: it has the most HP of the top builds (+1,150)</td></tr>
         <tr><td class="name">Team hunt as shooter, a blocker holds the mobs</td><td><b style="color:var(--tr)">A</b>, or <b style="color:var(--tl)">B</b></td><td>the spawn's element</td><td>B's Positional Tactics (distance +3 when nothing is next to you) and Gift of Life 2 almost catch up when you're never touched</td></tr>
         <tr><td class="name">Bosses: Bosstiary, Soul War, Rotten Blood</td><td><b style="color:var(--br)">C</b> with the Sanguine Crossbow</td><td>the boss's element</td><td>Single target: Avatar of Light <b>3</b>, Strong Ethereal Spear II, Ballistic Mastery (+10% critical damage with a crossbow)</td></tr>
+        <tr><td class="name">Elite Bounty Tasks, a new spot, Divine Defiance on</td><td><b style="color:var(--gold)">D</b></td><td>the spawn's element</td><td>Built so you don't die: Gift of Life 3, Positional Tactics, life and mana leech. It scores 16.8 against A's 15.0 when survival counts double, for about 1.7% less damage</td></tr>
         <tr><td class="name">Divine Grenade turns out weak in your test</td><td><b style="color:var(--tr)">A</b> still</td><td>as A</td><td>Even with Divine Grenade worth nothing A scores 12.1 against 12.0 for B: its top-right also carries Ethereal Barrage II, Caldera, distance and 2 vessels</td></tr>
       </tbody>
     </table>
@@ -922,9 +923,34 @@ table.crt td.neu { color: var(--muted); }
         <li><b>Dangerous exp:</b> leech, HP, mana and resistances count double, Gift of Life 1.2/1.7/2.2.</li>
         <li><b>Bosses:</b> Strong Ethereal Spear II 4.0 (it's most of your single-target damage), Ethereal Barrage II 1.4, Caldera and Dazzle near 0, Ballistic Mastery 1.0, Positional Tactics 0.4 (bosses reach you). Revelations: Divine Empowerment 1.0/1.5/2.2 and Avatar of Light 0.8/1.3/2.0 (you stand still and burst), Gift of Life 1.0/1.4/1.8.</li>
         <li><b>Team:</b> Positional Tactics 1.2, Gift of Life and Divine Empowerment lower, HP barely matters.</li>
+        <li><b>Survival (D):</b> as dangerous exp, with Gift of Life 1.5/3.0/5.0 and Avatar of Light 0.4/0.8/1.6.</li>
       </ul>
-      <p class="small"><b>Two presets:</b> A for exp, C for bosses. The Wheel and Gem Atelier open in any protection zone, so you can switch at the boss room's entrance: change the preset, then put gem 7 in the first greater vessel and take gem 10 out.</p>
+      <p class="small"><b>Presets:</b> A for exp, C for bosses, D for Divine Defiance days. The Wheel and Gem Atelier open in any protection zone, so you can switch at the boss room's entrance: change the preset, then put gem 7 in the first greater vessel and take gem 10 out.</p>
       <p class="small muted">Boss weights are my estimates, not measurements. Test C on a boss you know with the Impact Analyser before trusting the ranking.</p>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card" id="wheel-d">
+      <h3 style="color:var(--gold)">D · survival <span class="pill">score 16.8 on survival weights · Dec 1</span></h3>
+      <ul class="small">
+        <li><b>Top-left 900</b>, everything except the Divine Barrage slice: inner ring (Gem Vessel), 2nd ring both slices (Revelation Mastery, distance +1), 3rd ring by the top edge (life leech) and middle (Strong Ethereal Spear), 4th ring both slices (mana leech, Gem Vessel), outer ring (Positional Tactics) · <b>Gift of Life 3</b>.</li>
+        <li><b>Bottom-right 246:</b> the same as in B. Inner ring (Gem Vessel), 2nd ring by the bottom edge (Revelation Mastery), 3rd ring middle (Strong Ethereal Spear) · Avatar of Light 1. Spare 21 in the 2nd ring by the right edge.</li>
+        <li><b>Bottom-left 50:</b> inner ring only (Ethereal Barrage).</li>
+        <li><b>Top-right:</b> empty.</li>
+      </ul>
+      <p class="small"><b>Quickest from preset B:</b> in the bottom-left, take the points out of everything except the inner ring (325 points), then put them in the top-left 2nd ring by the top edge (75), 3rd ring by the top edge (100) and 4th ring by the top edge (150).</p>
+      <p class="small"><b>Gets:</b> Gift of Life 3, Positional Tactics, Strong Ethereal Spear II, Ethereal Barrage I, life leech +0.75%, mana leech +0.25%, distance +1, 3 gem vessels. Damage and healing +27. HP +900, mana +1,200.</p>
+      <p class="small"><b>Gems:</b> only 3 vessels, so one greater: gem 10 (mana leech +0.8%) stays; gem 5 and the mana gem come out. Lesser HP +200, regular for the spot's element.</p>
+    </div>
+    <div class="card">
+      <h3>When D, when A</h3>
+      <ul class="small">
+        <li><b>Use D with Divine Defiance</b> <button class="inc" type="button" data-w="utori hur">utori hur</button> on Elite Bounty Tasks, on a spot you don't know yet, and whenever you'd rather lose speed than a level.</li>
+        <li><b>Use A with Sharpshooter</b> <button class="inc" type="button" data-w="utori con">utori con</button> for normal exp, with pulls you can control.</li>
+        <li><b>For D:</b> Gift of Life 3 can stop one death. Positional Tactics works with the stance: distance +3 while nothing is next to you, holy and healing magic level +3 when something is. Leech on both bars.</li>
+        <li><b>Against D:</b> about 1.7% less damage than A on the exp weights (10.9 against 12.6). Ethereal Barrage drops to I, no Divine Grenade, 3 vessels instead of 5.</li>
+      </ul>
+      <p class="small muted">Gift of Life saves you once, then has a long cooldown that only runs outside protection zones while it's on your wheel. No Wheel slice strengthens Divine Defiance itself. Smaller pulls still protect you more than any build.</p>
     </div>
   </div>
   <h3 class="tbl-h" id="winter-wheel">The wheel after Nov 30</h3>
@@ -932,6 +958,7 @@ table.crt td.neu { color: var(--muted); }
     <button class="tab" role="tab" type="button" data-p="A" aria-selected="true"><span class="dot" style="background:var(--tr)"></span>A · four Revelations <span class="rec">pick</span></button>
     <button class="tab" role="tab" type="button" data-p="B" aria-selected="false"><span class="dot" style="background:var(--tl)"></span>B · Positional Tactics</button>
     <button class="tab" role="tab" type="button" data-p="C" aria-selected="false"><span class="dot" style="background:var(--br)"></span>C · bosses</button>
+    <button class="tab" role="tab" type="button" data-p="D" aria-selected="false"><span class="dot" style="background:var(--gold)"></span>D · survival</button>
     <button class="tab" role="tab" type="button" data-p="old" aria-selected="false"><span class="dot" style="background:var(--bl)"></span>your old exp, after the update</button>
   </div>
   <div class="wheel-main">
@@ -1424,6 +1451,7 @@ table.crt td.neu { color: var(--muted); }
     <li><span class="when">Nov 30, 01:40</span>Winter Update scenarios: A stays the wheel for exp (seal, dangerous spots, team); new build C for bosses (Strong Ethereal Spear II, Ballistic Mastery, three Revelations at stage 2).</li>
     <li><span class="when">Nov 30, server save</span>Winter Update: Vessel Resonance and gem domains go, up to 8 gems. See <a href="#winter">Wheel after Nov 30</a>.</li>
     <li><span class="when">Nov 30, 12:10</span>Update live. Your presets A, B and C showed the preview was wrong in the bottom-right (Strong Ethereal Spear is the 3rd ring middle) and that Revelations count only full slices above the threshold; all three builds searched again.</li>
+    <li><span class="when">Dec 1</span>Wheel D (survival) added for Divine Defiance days: Gift of Life 3, Positional Tactics, leech. Stance step added to Before every hunt.</li>
     <li><span class="when">Nov 30, 18:54 and 19:23</span>Two deaths on the DT seal −1: a dark torturer at 1214, then a vexclaw at 1213 (20.0%) after 24 minutes in a pull of about ten vexclaws. Level 1211 afterwards. First Hunt Analyser logged.</li>
   </ol>
 </section>
@@ -1783,6 +1811,10 @@ table.crt td.neu { color: var(--muted); }
       a: { TL1: 50, TL2a: 75, TL2b: 21, TL3b: 100, BL1: 50, BL2a: 75, BL2b: 75, BR1: 50, BR2a: 75, BR2b: 75, BR3a: 100, BR3b: 100, BR4b: 150, BR5: 200 },
       gems: ["HP +200", "the regular gem matching the boss's element", "gem 7: Revelation Mastery Avatar of Light +150 · HP +100, energy +1% · fire +1%, ice +1%", "HP +200"],
       code: "", check: [1000, 1488, 1000, "11.25", 32] },
+    D: { label: "D · survival", rm: {},
+      a: { TL1: 50, TL2a: 75, TL2b: 75, TL3a: 100, TL3b: 100, TL4a: 150, TL4b: 150, TL5: 200, BL1: 50, BR1: 50, BR2a: 75, BR2b: 21, BR3b: 100 },
+      gems: ["HP +200", "the regular gem matching the spot's element", "gem 10: mana leech +0.8% · fire +2% · ice +1%, energy +1%"],
+      code: "", check: [900, 1200, 600, "29.70", 27] },
     old: { label: "your Nov 24 exp, after the update", rm: { BL: 150 },
       a: { TL1: 50, TL2a: 75, TL2b: 75, TL3b: 100, TL3c: 46, BL1: 50, BL2a: 75, BL2b: 75, BL3a: 100, BL3b: 100, BL3c: 100, BL4b: 150, BL5: 200 },
       gems: ["a lesser gem", "a regular gem", "gem 5: Revelation Mastery Divine Empowerment +150"],
@@ -1804,7 +1836,7 @@ table.crt td.neu { color: var(--muted); }
   }
   // self-check against TibiaPal's winter planner (Nov 29)
   Object.keys(P).forEach(function (k) { var t = sum(P[k]), c = P[k].check; console.assert(t.pts === 1196 && t.hp === c[0] && t.mana === c[1] && t.cap === c[2] && t.mitTxt === c[3] && t.dmg === c[4], "winter wheel " + k); });
-  console.assert(sum(P.A).stage.TR === 2 && sum(P.A).stage.BL === 1 && sum(P.A).stage.BR === 1 && sum(P.A).conv.SES === 2 && sum(P.B).stage.TL === 2 && sum(P.B).stage.BL === 2 && sum(P.C).stage.BR === 3 && sum(P.C).conv.BM === 1 && sum(P.old).stage.BL === 3, "winter stages");
+  console.assert(sum(P.A).stage.TR === 2 && sum(P.A).stage.BL === 1 && sum(P.A).stage.BR === 1 && sum(P.A).conv.SES === 2 && sum(P.B).stage.TL === 2 && sum(P.B).stage.BL === 2 && sum(P.C).stage.BR === 3 && sum(P.C).conv.BM === 1 && sum(P.D).stage.TL === 3 && sum(P.D).conv.PT === 1 && sum(P.D).gv === 3 && sum(P.old).stage.BL === 3, "winter stages");
 
   function convList(t) {
     var o = [];
