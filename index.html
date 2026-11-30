@@ -464,7 +464,7 @@ table.crt td.neu { color: var(--muted); }
       <h1>Ven Vil</h1>
       <div class="voc">Royal Paladin · formerly Taktyczny Wojczek (Celesta)</div>
     </div>
-    <div class="lvl-badge" aria-label="Level 1211 after two deaths on Nov 30"><span>Level</span><b>1211</b><span>Nov 30 · after 2 deaths</span></div>
+    <div class="lvl-badge" aria-label="Level 1211, 56 percent to 1212"><span>Level</span><b>1211</b><span>56% · Nov 30</span></div>
   </div>
   <div class="status">
     <span class="pill good">Bought Nov 15 for 50,000 TC</span>
@@ -556,7 +556,7 @@ table.crt td.neu { color: var(--muted); }
   </div>
   <ol class="todo">
     <li><div><p><b>Charms: the seal is full.</b> All four majors are fully upgraded (Divine Wrath on Vexclaw, Freeze on Dark Torturer, Zap on Hellflayer, Low Blow 9% on Grimeleech) and 506 points are left. The one change worth paying for: swap Low Blow and Divine Wrath so the crit sits on the Vexclaws (two clears, about 182k). See <a href="#systems">charms</a>.</p></div></li>
-    <li class="urgent"><div><p><b>Buy the blessings again before the next hunt.</b> You died twice on Nov 30, at 18:54 to a dark torturer and at 19:23 to a vexclaw, and each death uses all seven up. Level went 1214 → 1211. Henricus sells the five regular ones together; Blood and Heart of the Mountain separately. See <a href="#systems">blessings</a>.</p></div></li>
+    <li class="urgent"><div><p><b>Buy the blessings again before the next hunt.</b> You died twice on Nov 30, at 18:54 to a dark torturer and at 19:23 to a vexclaw, and each death uses all seven up. Level went 1214 (71.5%) → 1211 (56%): about 231 million exp, roughly 2.5 levels. Henricus sells the five regular ones together; Blood and Heart of the Mountain separately. See <a href="#systems">blessings</a>.</p></div></li>
     <li class="urgent"><div><p><b>Smaller pulls on the seal.</b> At 19:23 you had about ten vexclaws plus hellflayers and a dark torturer on you: 309,065 damage taken in 24 minutes, peaks of 5,384 per second against 13,435 HP. Vexclaws dealt 75% of it, 60% of all damage was physical. Pull 4–6 vexclaws, kill, then pull again; keep Strong Ethereal Spear and Divine Caldera for the pack, and step back to a corner when HP drops under 60%. See <a href="#log">Hunt log</a>.</p></div></li>
     <li class="urgent"><div><p><b>Renew Vampirism on the Unerring.</b> It has 1 h 37 min left (Nov 30, 00:28) and it is half of your 50% life leech from imbuements. Your main set since Nov 30: Crypt Spine, Falcon Coif, Unerring, Falcon Greaves, Winged Boots, Foxtail, Butterfly Ring, Naga Quiver. When the shared Sanguine Crossbow or Sanguine Bow and the Moonsilver Trail Hood are free, they're the stronger pick. See <a href="#gear">Equipment</a> and <a href="#sets">Sets by element</a>.</p></div></li>
     <li><div><p><b>Give the Soulpiercer a Vampirism</b> if you'll use it for death spawns; its third slot is empty.</p></div></li>
@@ -1323,7 +1323,7 @@ table.crt td.neu { color: var(--muted); }
   <div class="card calc">
     <h3>How long to a level</h3>
     <div class="row">
-      <label>Your exp now<input type="number" id="pExp" value="29452973000" min="0" step="1000000"></label>
+      <label>Your exp now<input type="number" id="pExp" value="29493933976" min="0" step="1000000"></label>
       <label>Exp per day<input type="number" id="pRate" value="300000000" min="1" step="10000000"></label>
       <label>Target level<input type="number" id="pTarget" value="1300" min="2" max="3000"></label>
     </div>
@@ -1625,7 +1625,7 @@ table.crt td.neu { color: var(--muted); }
   function expFor(L) { return Math.floor(50 * (L * L * L - 6 * L * L + 17 * L - 12) / 3); }
   function levelFor(x) { var L = 1; while (expFor(L + 1) <= x) L++; return L; }
   console.assert(levelFor(29549286913) === 1212 && expFor(1214) === 29672769900, "exp table");
-  var LV = [["Nov 15", 1212, 29549286913, "Auction (31.6% to 1213)"], ["Nov 24, 02:18", 1214, null, "tibia.com, last login"], ["Nov 24, 11:34", 1214, 29739360003, "Cyclopedia screenshot (90.6% to 1215)"], ["Nov 27, 22:41", 1215, null, "Died at 1215 to a vexclaw (tibia.com)"], ["Nov 29, 02:56", 1214, 29700833133, "Skills screenshot (38.2% to 1215), after the death"], ["Nov 30, 00:28", 1214, 29725347356, "Cyclopedia screenshot (71.5% to 1215)"], ["Nov 30, 18:54", 1214, null, "Died at 1214 to a dark torturer (tibia.com)"], ["Nov 30, 19:23", 1213, 29614053611, "Death screenshot (20.0% to 1214), died to a vexclaw"], ["Nov 30, 20:11", 1211, null, "tibia.com after both deaths"]];
+  var LV = [["Nov 15", 1212, 29549286913, "Auction (31.6% to 1213)"], ["Nov 24, 02:18", 1214, null, "tibia.com, last login"], ["Nov 24, 11:34", 1214, 29739360003, "Cyclopedia screenshot (90.6% to 1215)"], ["Nov 27, 22:41", 1215, null, "Died at 1215 to a vexclaw (tibia.com)"], ["Nov 29, 02:56", 1214, 29700833133, "Skills screenshot (38.2% to 1215), after the death"], ["Nov 30, 00:28", 1214, 29725347356, "Cyclopedia screenshot (71.5% to 1215)"], ["Nov 30, 18:54", 1214, null, "Died at 1214 to a dark torturer (tibia.com)"], ["Nov 30, 19:23", 1213, 29614053611, "Death screenshot (20.0% to 1214), died to a vexclaw"], ["Nov 30, 20:30", 1211, 29493933976, "After both deaths: 56% to 1212 (you, Nov 30)"]];
   document.getElementById("lvRows").innerHTML = LV.slice().reverse().map(function (r) { return "<tr><td>" + r[0] + '</td><td class="n">' + r[1] + '</td><td class="n">' + (r[2] ? n(r[2]) : "—") + "</td><td>" + r[3] + "</td></tr>"; }).join("");
   function projRender() {
     var x = Math.max(0, +document.getElementById("pExp").value || 0), rate = Math.max(1, +document.getElementById("pRate").value || 1), t = Math.max(2, Math.min(3000, +document.getElementById("pTarget").value || 1300));
