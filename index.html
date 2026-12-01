@@ -900,6 +900,19 @@ table.crt td.neu { color: var(--muted); }
       <p class="small"><b>Gets:</b> <b>Divine Barrage II</b> (+12% base damage), Divine Caldera II, Divine Empowerment 2, Gift of Life 1, Avatar of Light 1, distance +3, 4 gem vessels. Damage and healing +21. HP +1,050.</p>
       <p class="small"><b>Gems:</b> lesser HP +200 · regular with the boss's element · greater gem 7 (Revelation Mastery Avatar of Light) · lesser HP +200. From Holy Guard: take gems 9 and 10 out, put gem 7 in vessel 3.</p>
     </div>
+    <div class="card" id="wheel-strike">
+      <h3 style="color:var(--fire)">Holy Strike · max attack <span class="pill">attack 15.0 · survival 16.8</span></h3>
+      <ul class="small">
+        <li><b>Bottom-right 300, fill it first:</b> inner ring (Gem Vessel), 2nd ring both slices (Revelation Mastery, distance +1), 3rd ring by the right edge (<b>Divine Barrage</b>) · <b>Avatar of Light 2</b> with gem 7.</li>
+        <li><b>Bottom-left 525, without the inner ring:</b> 2nd ring by the bottom edge (Gem Vessel; it hangs on the bottom-right slice next to it), 3rd ring by the bottom edge (distance +1), 4th ring by the bottom edge (Gem Vessel), outer ring (<b>Divine Caldera</b>) · Divine Empowerment 2.</li>
+        <li><b>Top-left 225:</b> inner ring (Gem Vessel), 2nd ring by the left edge (distance +1), 3rd ring by the left edge (<b>Divine Barrage</b>). No Gift of Life.</li>
+        <li><b>Top-right 125:</b> inner ring (<b>Divine Caldera</b>), 2nd ring by the right edge (Revelation Mastery) · Divine Grenade 1.</li>
+        <li>18 spare points: top-left 3rd ring middle (HP +36).</li>
+      </ul>
+      <p class="small"><b>Gets:</b> <b>Divine Barrage II</b> and <b>Divine Caldera II</b> (both of your spells at the top), Avatar of Light 2, Divine Empowerment 2, Divine Grenade 1, distance +3, 4 gem vessels. Damage and healing +26. HP +886, mana +825. No leech, no Gift of Life.</p>
+      <p class="small"><b>Gems:</b> lesser HP +200 · regular for the spot · greater gem 7 (Revelation Mastery Avatar of Light, needed for stage 2: 300 + 125 + 150 = 575) · lesser mana +300.</p>
+      <p class="small"><b>Against Holy Rush:</b> the same steady damage (13.9 vs 14.0 with survival set to 0); with Avatar of Light counted it wins, 15.0 vs 14.7. <b>Divine Defiance:</b> no slice boosts the stance itself. Its +9 magic level comes from your distance skill, so it is the same on every wheel; distance +3 adds only about 0.2.</p>
+    </div>
   </div>
 
   <div class="card" id="cousin">
@@ -914,8 +927,8 @@ table.crt td.neu { color: var(--muted); }
     <div class="card" id="stances">
       <h3>Stance and wheel go together</h3>
       <ul class="small">
-        <li><b>Divine Defiance</b> <button class="inc" type="button" data-w="utori hur">utori hur</button> <b>+ Holy Guard</b> (or Holy Rush), your default. About +9 holy and healing magic level (6% of distance) for Divine Barrage, Divine Caldera and your healing, roughly +5–7% damage, plus 12% dodge against monsters not next to you.</li>
-        <li><b>Sharpshooter</b> <button class="inc" type="button" data-w="utori con">utori con</button> <b>+ A</b>, only with the physical rotation: Ethereal Barrage <button class="inc" type="button" data-w="exori dir moe">exori dir moe</button> and Strong Ethereal Spear. Distance 150 → ~198 feeds those spells. With your holy spells it mostly boosts auto-attacks, about +3%.</li>
+        <li><b>Divine Defiance</b> <button class="inc" type="button" data-w="utori hur">utori hur</button> <b>+ Holy Guard</b> (or Holy Rush, or Holy Strike), your default. About +9 holy and healing magic level (6% of distance) for Divine Barrage, Divine Caldera and your healing, roughly +5–7% damage, plus 12% dodge against monsters not next to you.</li>
+        <li><b>Sharpshooter</b> <button class="inc" type="button" data-w="utori con">utori con</button> <b>+ Sharpshot</b>, only with the physical rotation: Ethereal Barrage <button class="inc" type="button" data-w="exori dir moe">exori dir moe</button> and Strong Ethereal Spear. Distance 150 → ~198 feeds those spells. With your holy spells it mostly boosts auto-attacks, about +3%.</li>
         <li><b>Check it in game:</b> with Divine Defiance on, Combat Stats should show magic level about 9 higher. The Hunt Analyser's damage by element shows your holy share: mostly holy means Holy Guard and Holy Rush are right.</li>
       </ul>
     </div>
@@ -940,18 +953,20 @@ table.crt td.neu { color: var(--muted); }
         <tr><td class="name">Exp: DT seal −1, Grounds of Fire and Damnation, Library</td><td><b style="color:var(--gold)">Holy Guard</b>, or <b style="color:var(--bl)">Holy Rush</b> for long calm sessions, + Divine Defiance</td><td><span class="el fire">fire</span> and <span class="el phys">physical</span> resistance (the seal hits you 62.5% physical, 19.4% fire)</td><td>Caldera II and Barrage I on the spells you cast. Holy Guard keeps Gift of Life 2 and life leech; Holy Rush takes Divine Empowerment 3 and +36 damage and healing instead</td></tr>
         <tr><td class="name">Elite Bounty Tasks, new or dangerous spots: Deeper Ingol, Upper Roshamuul</td><td><b style="color:var(--gold)">Holy Guard</b> + Divine Defiance</td><td><span class="el energy">energy</span> at Ingol, HP gems at Roshamuul</td><td>Holy Guard is the best of all wheels when survival counts double (20.0)</td></tr>
         <tr><td class="name">Bosses: Bosstiary, Soul War, Rotten Blood</td><td><b style="color:var(--br)">Holy Boss</b> + Divine Defiance</td><td>the boss's element</td><td>Divine Barrage II, Caldera II, Avatar of Light 1, distance +3</td></tr>
+        <tr><td class="name">Max damage: short hard sessions with Avatar of Light, safe spots, team hunts with a blocker</td><td><b style="color:var(--fire)">Holy Strike</b> + Divine Defiance</td><td>the spot's element</td><td>Divine Barrage II and Caldera II together with Avatar of Light 2; gives up Gift of Life and leech, so not for dangerous spots</td></tr>
         <tr><td class="name">Monsters that resist holy</td><td><b style="color:var(--tr)">Sharpshot</b> + Sharpshooter</td><td>the spawn's element</td><td>Switch to Ethereal Barrage and Strong Ethereal Spear; they scale with distance, which Sharpshooter raises by 32%</td></tr>
         <tr><td class="name">Team hunt as shooter</td><td><b style="color:var(--gold)">Holy Guard</b></td><td>the spawn's element</td><td>Positional Tactics isn't worth its 575 points when your damage is holy</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="small"><b>Holy weights:</b> Divine Barrage augment 3.1 / 4.6 and Divine Caldera II 3.4 (+8–12% base damage × ~85% base share × ~40–45% of your damage each), Ethereal Barrage and Strong Ethereal Spear 0, distance +1 0.15 (it now feeds only auto-attacks and Divine Defiance), gem 1 (Caldera critical damage) 0.4. Survival: leech, HP, mana and resistances count double, Gift of Life 1.5/3.0/5.0. Bosses: Revelations 1.0–2.2, Avatar of Light 0.8/1.3/2.0.</p>
+  <p class="small"><b>Holy weights:</b> Divine Barrage augment 3.1 / 4.6 and Divine Caldera II 3.4 (+8–12% base damage × ~85% base share × ~40–45% of your damage each), Ethereal Barrage and Strong Ethereal Spear 0, distance +1 0.15 (it now feeds only auto-attacks and Divine Defiance), gem 1 (Caldera critical damage) 0.4. Survival: leech, HP, mana and resistances count double, Gift of Life 1.5/3.0/5.0. Bosses: Revelations 1.0–2.2, Avatar of Light 0.8/1.3/2.0. Max attack (Holy Strike): leech, HP, mana, resistances and Gift of Life 0, Avatar of Light 0.8/1.3/2.0.</p>
   <p class="small muted">The damage shares are my estimate, not game data. The stance numbers come from the Veritass research and your Nov 30 screenshots; tibia.com and the wikis refused my fetches on Dec 1.</p>
   <h3 class="tbl-h" id="winter-wheel">The wheel after Nov 30</h3>
   <div class="tabs" id="wheelTabs" role="tablist" aria-label="Winter Update builds">
     <button class="tab" role="tab" type="button" data-p="H2" aria-selected="true"><span class="dot" style="background:var(--gold)"></span>Holy Guard · damage + survival <span class="rec">pick</span></button>
     <button class="tab" role="tab" type="button" data-p="Hplus" aria-selected="false"><span class="dot" style="background:var(--bl)"></span>Holy Rush · max exp</button>
     <button class="tab" role="tab" type="button" data-p="C2" aria-selected="false"><span class="dot" style="background:var(--br)"></span>Holy Boss · bosses</button>
+    <button class="tab" role="tab" type="button" data-p="Strike" aria-selected="false"><span class="dot" style="background:var(--fire)"></span>Holy Strike · max attack</button>
     <button class="tab" role="tab" type="button" data-p="A" aria-selected="false"><span class="dot" style="background:var(--tr)"></span>Sharpshot · physical</button>
     <button class="tab" role="tab" type="button" data-p="old" aria-selected="false"><span class="dot" style="background:var(--bl)"></span>your old exp, after the update</button>
   </div>
@@ -1446,6 +1461,7 @@ table.crt td.neu { color: var(--muted); }
     <li><span class="when">Nov 30, 01:40</span>Winter Update scenarios: A stays the wheel for exp (seal, dangerous spots, team); new build C for bosses (Strong Ethereal Spear II, Ballistic Mastery, three Revelations at stage 2).</li>
     <li><span class="when">Nov 30, server save</span>Winter Update: Vessel Resonance and gem domains go, up to 8 gems. See <a href="#winter">Wheel after Nov 30</a>.</li>
     <li><span class="when">Nov 30, 12:10</span>Update live. Your presets A, B and C showed the preview was wrong in the bottom-right (Strong Ethereal Spear is the 3rd ring middle) and that Revelations count only full slices above the threshold; all three builds searched again.</li>
+    <li><span class="when">Dec 1, 15:00</span>New wheel Holy Strike for max attack on Divine Barrage and Divine Caldera: both at II, Avatar of Light 2, distance +3.</li>
     <li><span class="when">Dec 1, 14:40</span>Wheels renamed: H2 → Holy Guard, H+ → Holy Rush, C2 → Holy Boss, A → Sharpshot.</li>
     <li><span class="when">Dec 1, 13:15</span>Your cousin's Default-Preset read from screenshots: Divine Empowerment 3 by connecting through the neighbour domain. New wheels H2 (damage + survival) and H+ (max exp) use the same trick plus Caldera II.</li>
     <li><span class="when">Dec 1</span>Wheels rebuilt for your real rotation (Divine Barrage and Divine Caldera, holy, scale with magic level): H for exp with Divine Defiance, C2 for bosses; A stays only for Sharpshooter with physical spells. B, C and D dropped. Stance step added to Before every hunt.</li>
@@ -1812,6 +1828,10 @@ table.crt td.neu { color: var(--muted); }
       a: { TL1: 50, TL2b: 75, TL3b: 100, TL3c: 100, TR1: 50, BL1: 50, BL2b: 75, BL3c: 100, BL4b: 150, BL5: 200, BR1: 50, BR2a: 18, BR2b: 75, BR3c: 100 },
       gems: ["HP +200", "the regular gem with the boss's element", "gem 7: Revelation Mastery Avatar of Light +150 · HP +100, energy +1% · fire +1%, ice +1%", "HP +200"],
       code: "", check: [1050, 975, 1200, "18.22", 21] },
+    Strike: { label: "Holy Strike · max attack", rm: { BR: 150 },
+      a: { TL1: 50, TL2b: 75, TL3b: 18, TL3c: 100, TR1: 50, TR2a: 75, BL2b: 75, BL3c: 100, BL4b: 150, BL5: 200, BR1: 50, BR2a: 75, BR2b: 75, BR3c: 100 },
+      gems: ["HP +200", "the regular gem for the spot (fire +3% on the seal)", "gem 7: Revelation Mastery Avatar of Light +150 · HP +100, energy +1% · fire +1%, ice +1%", "mana +300"],
+      code: "", check: [886, 825, 1500, "22.50", 26] },
     old: { label: "your Nov 24 exp, after the update", rm: { BL: 150 },
       a: { TL1: 50, TL2a: 75, TL2b: 75, TL3b: 100, TL3c: 46, BL1: 50, BL2a: 75, BL2b: 75, BL3a: 100, BL3b: 100, BL3c: 100, BL4b: 150, BL5: 200 },
       gems: ["a lesser gem", "a regular gem", "gem 5: Revelation Mastery Divine Empowerment +150"],
@@ -1833,7 +1853,7 @@ table.crt td.neu { color: var(--muted); }
   }
   // self-check against TibiaPal's winter planner (Nov 29)
   Object.keys(P).forEach(function (k) { var t = sum(P[k]), c = P[k].check; console.assert(t.pts === (k === "old" ? 1196 : 1193) && t.hp === c[0] && t.mana === c[1] && t.cap === c[2] && t.mitTxt === c[3] && t.dmg === c[4], "winter wheel " + k); });
-  console.assert(sum(P.A).stage.TR === 2 && sum(P.A).conv.SES === 2 && sum(P.H2).stage.TL === 2 && sum(P.H2).stage.BL === 2 && sum(P.H2).stage.BR === 1 && sum(P.H2).conv.DC === 2 && sum(P.H2).gv === 5 && sum(P.Hplus).stage.BL === 3 && sum(P.Hplus).stage.TR === 1 && sum(P.Hplus).conv.DC === 2 && sum(P.Hplus).gv === 4 && sum(P.C2).conv.DB === 2 && sum(P.C2).stage.BR === 1 && sum(P.C2).gv === 4 && sum(P.old).stage.BL === 3, "winter stages");
+  console.assert(sum(P.A).stage.TR === 2 && sum(P.A).conv.SES === 2 && sum(P.H2).stage.TL === 2 && sum(P.H2).stage.BL === 2 && sum(P.H2).stage.BR === 1 && sum(P.H2).conv.DC === 2 && sum(P.H2).gv === 5 && sum(P.Hplus).stage.BL === 3 && sum(P.Hplus).stage.TR === 1 && sum(P.Hplus).conv.DC === 2 && sum(P.Hplus).gv === 4 && sum(P.C2).conv.DB === 2 && sum(P.C2).stage.BR === 1 && sum(P.C2).gv === 4 && sum(P.Strike).conv.DB === 2 && sum(P.Strike).conv.DC === 2 && sum(P.Strike).conv["+1"] === 3 && sum(P.Strike).stage.BR === 2 && sum(P.Strike).stage.TL === 0 && sum(P.Strike).gv === 4 && sum(P.old).stage.BL === 3, "winter stages");
 
   function convList(t) {
     var o = [];
